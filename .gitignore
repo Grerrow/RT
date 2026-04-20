@@ -1,0 +1,3 @@
+/target
+//ignore ppm files
+*.ppm
